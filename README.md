@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة rotary_embedding_torch للغة APL
 
 مكتبة rotary_embedding_torch للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `rotary_embedding_torch`.
